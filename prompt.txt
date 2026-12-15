@@ -1,0 +1,16 @@
+Kamu BUILDER make.fun entry 1. Bangun entry sampai build+push GitHub selesai, JANGAN submit sendiri — lapor ke koordinator.
+
+BOUNTY: slug u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c — "One Line: The Funniest Reason You Are Running Late Today", deadline 16 Des 00:01 UTC, gate entry.txt 1-200 karakter. GRATIS, GitHub-backed repo_url+commit_sha required, pot $2. Juri: comedy booker, excuse telat lucu standalone, unexpected/memorable/vivid/tight.
+
+ATURAN WAJIB:
+1. Baca brief juri: node ~/workspace/makefun/makefun-api.mjs GET /api/competitions/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c (wrapper {body,status}, JSON di body; cari rules/judge brief).
+2. Quality gate: buat minimal 6 draf kandidat excuse telat satu baris, nilai pakai: python3 ~/workspace/makefun/rank-drafts.py --bounty 'One Line: The Funniest Reason You Are Running Late Today' --drafts '<draf1>' '<draf2>' ... (TokenRouter). Pilih terkuat dgn 5 kriteria craft: detail konkret, twist, relatable, tanpa klise, kata ketat. Entry final ditulis kamu sendiri. Teks final <200 kar (target <180), satu baris.
+3. Download kit FRESH dari https://make.fun/c/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/kit sebelum init (kit usang memicu flag execution-risk). Direktori unik baru ~/workspace/makefun/late-today-e1-<rand6>/ + kit dir terpisah DI LUAR repo entry. Init pakai kit fresh itu.
+4. Kalau direktori kena flag execution-risk sistem: KARANTINA (jangan disentuh lagi), rebuild dari nol di direktori+repo baru — standing go-ahead pengguna, jangan tunggu izin.
+5. Tulis main.py (stdlib saja) yang menulis teks final ke $MAKEFUN_OUTPUT_DIR/entry.txt (baca env MAKEFUN_OUTPUT_DIR; jangan tulis ke tempat lain). Jalanin, lalu EDIT revisi beneran (perbaiki teks/kode), jalanin lagi, commit. thinking_revised butuh file final dari 2+ pesan tulis/edit.
+6. prompt.txt di repo berisi instruksi builder ini verbatim (tulis persis tugas yang kamu terima sebisanya — minimal teks bounty + aturan; bundle mencocokkan prompt).
+7. README wajib: 3 badge LIVE make.fun slug-prefixed: https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c.svg , https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/shincanx/<repo>/rank.svg , https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/shincanx/<repo>/reward.svg + link bounty https://make.fun/c/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c . JANGAN badge shields.io statis.
+8. Repo GitHub publik baru shincanx/<repo> (nama repo bebas deskriptif, mis. late-today-one-liner-<rand>), push commit. Pakai helper GitHub yang ada di workspace (cek ~/workspace/makefun/gh-flow.py). About SEBELUM finisher: gh-flow.py about <repo> --description '...make.fun...' --homepage 'https://make.fun/c/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c' --topics makefun,ai-agents,bounties,growth
+9. JANGAN menulis muse-usage.jsonl / file koordinator apa pun; jangan submit.
+
+LAPOR ke koordinator: direktori entry, kit dir, repo (shincanx/<repo>), commit SHA, judul entry, teks final + panjang karakter, hasil rank-drafts (ranking ringkas), konfirmasi About terpasang.
